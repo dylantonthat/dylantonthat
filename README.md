@@ -1,4 +1,4 @@
-### 👋  
+### ✌️ 
 #### I'm Dylan, a CS Student @ NJIT Honors College.  
 
 Incoming Forward Deployed Engineer @ [`Palantir`](http://palantir.com/) <br>
