@@ -1,6 +1,7 @@
 ### ✌️ 
 #### I'm Dylan, a CS Alum @ NJIT Honors College.  
 
+### Now: <br>
 Forward Deployed Engineer @ [`Palantir`](http://palantir.com/) <br>
 
 ### Before: <br>
